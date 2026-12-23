@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.addaghor.app",
+    "sha256_cert_fingerprints": ["0C:82:3C:76:16:75:C3:92:E2:1E:A2:53:29:89:9A:CB:71:83:70:48:D4:39:37:25:67:08:C8:F2:B2:6B:E6:E1"]
+  }
+}]
